@@ -169,3 +169,7 @@ SSL issues?
 ## License
 
 MIT License
+
+---
+
+Built by **[Sharif Ahammed](https://sharif.bd/)** (nuxrif), software engineer from Dhaka, Bangladesh. Project page: [sharif.bd/projects/n8n-auto-installer](https://sharif.bd/projects/n8n-auto-installer/)
